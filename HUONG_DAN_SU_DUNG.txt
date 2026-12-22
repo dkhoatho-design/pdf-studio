@@ -1,0 +1,47 @@
+PDF MATH STUDIO — PHIEN BAN 100% RUST (MIEN PHI CHO, TANG BAN BE)
+==================================================================
+
+1. CACH CHAY NGAY (KHONG CAN CAI DAT)
+-------------------------------------
+- Giai nen toan bo tep .zip vao mot thu muc tren may tinh (giu PDFMathStudio.exe
+  va pdfium.dll nam canh nhau trong cung thu muc).
+- Nhap dup vao PDFMathStudio.exe de mo ung dung.
+- Luu y lan dau mo tren Windows: neu hien bang xanh "Windows protected your PC"
+  do tep chua ky chung thu so thuong mai, hay bam:
+    More info (Thong tin them) -> Run anyway (Van chay).
+
+2. CAC TINH NANG CHINH
+----------------------
+- Thao tac PDF tren may (luon giu nguyen tep PDF goc):
+  * Xem truoc tung trang, phong to / thu nho.
+  * Nhap pham vi trang linh hoat (VD: 1-3, 7, 10-12; de trong = tat ca).
+  * Tach trang, Ghep nhieu PDF, Xoay trang (90 / 180 / 270 do).
+
+- Xuat Word (.docx) — 2 che do:
+  (1) Word giu nguyen trang (Offline):
+      Moi trang PDF thanh anh dung ti le va dung chieu doc/ngang trang.
+      Co 2 muc: Nhe (150 DPI, gon nhe) va Ro de in (300 DPI, sac net).
+  (2) Word chinh sua duoc (OMML + OCR):
+      Van ban thanh doan Word; cong thuc Toan thanh phuong trinh Word goc (OMML)
+      co the bam truc tiep vao tu so, mau so, so mu, dau am va o ma tran de sua.
+      * Trang scan tu dong chay OCR offline (Tesseract neu co san, hoac Windows OCR
+        co san tren Windows 10/11).
+      * Che do Mathpix qua mang (tuy chon): chi gui rieng cac trang chon / vung
+        cong thuc khoanh khi ban chu dong nhap App ID/Key va tich xac nhan.
+
+- Khoanh vung mot cong thuc:
+  Bat o "Bat che do khoanh vung cong thuc", keo chuot tren trang xem truoc,
+  bam nhan dang, soat lai LaTeX roi bam xuat ra file Word chua phuong trinh OMML.
+
+3. MEU OCR TIENG VIET TOT HON KHI CHAY OFFLINE
+----------------------------------------------
+- Tren Windows 10/11: vao Settings -> Time & language -> Language & region ->
+  Add a language -> Vietnamese (Tieng Viet) de Windows OCR ho tro nhan dang dau
+  tieng Viet truc tiep ngoai tuyen.
+- Hoac cai Tesseract OCR (mien phi, Apache-2.0) kem goi du lieu "vie".
+
+4. GIAY PHEP MIEN PHI
+---------------------
+Ung dung duoc phat hanh theo giay phep MIT (xem LICENSE.txt) va chi su dung cac
+thu vien giay phep thoang (MIT / Apache-2.0 / BSD-3-Clause, bao gom PDFium cua
+Google/Chromium). Ban co the tu do sao chep, chia se va tang ban be mien phi.

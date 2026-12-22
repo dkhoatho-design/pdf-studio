@@ -1,0 +1,44 @@
+[package]
+name = "pdf-math-studio-rs"
+version = "3.0.0"
+edition = "2021"
+license = "MIT"
+description = "PDF Studio — 100% Pure Rust PDF/EPUB/MOBI/DOCX Reader & Word OMML Math Exporter (MIT License)."
+
+[lib]
+name = "pdf_math_studio"
+path = "src/lib.rs"
+
+[[bin]]
+name = "PDFStudio"
+path = "src/main.rs"
+
+[features]
+default = []
+installer = []
+
+[[bin]]
+name = "PDFStudio_Setup"
+path = "src/bin/setup_installer.rs"
+required-features = ["installer"]
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow"] }
+egui = "0.29"
+rfd = "0.15"
+lopdf = "0.34"
+pdfium-render = "0.8"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+ureq = { version = "2.10", default-features = false, features = ["json", "native-tls"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+base64 = "0.22"
+regex = "1.11"
+once_cell = "1.20"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

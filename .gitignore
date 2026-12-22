@@ -1,0 +1,29 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Packaged installers & release outputs (publish via GitHub Releases)
+/release_gift/
+/assets/payload.zip
+*.exe
+*.zip
+*.apk
+
+# Local secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+*.tmp
+temp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
